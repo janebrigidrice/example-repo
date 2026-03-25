@@ -1,0 +1,54 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="greeting">Welcome to the Jane's Shop</h1>
+  </header>
+
+  <section class="user-section">
+    <h2>User Preferences</h2>
+
+    <label for="username">Enter your name:</label>
+    <input type="text" id="username" placeholder="Your name" />
+    <button id="saveNameBtn">Save Name</button>
+
+    <label for="fontSelect">Choose a font for this session:</label>
+    <select id="fontSelect">
+      <option value="Arial">Arial</option>
+      <option value="'Times New Roman'">Times New Roman</option>
+      <option value="'Courier New'">Courier New</option>
+      <option value="Verdana">Verdana</option>
+    </select>
+    <button id="saveFontBtn">Apply Font</button>
+  </section>
+
+  <section class="catalog-section">
+    <h2>Product Catalog</h2>
+    <div id="productCatalog" class="product-grid"></div>
+  </section>
+
+  <section class="cart-section">
+    <h2>Shopping Cart</h2>
+      <ul id="cartItems"></ul>
+      <p id="emptyCartMessage">Your cart is empty.</p>
+    <h3>Total: <span id="totalPrice">€0.00</span></h3>
+    <button id="clearCartBtn">Clear Cart</button>
+    <button id="resetPrefsBtn">Reset Preferences</button>
+  </section>
+
+  <section class="cache-section">
+    <h2>Performance</h2>
+    <p id="cacheMessage">Checking cache status...</p>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
